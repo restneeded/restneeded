@@ -1,0 +1,137 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=140&color=000000&text=RESTNEEDED&fontColor=ffffff&fontSize=52&fontAlignY=50&desc=security%20%C2%B7%20anti-cheat%20%C2%B7%20full%20stack%20%C2%B7%20ops&descAlignY=72&descSize=15&descColor=b0b0b0&section=header" alt="restneeded"/>
+
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=FFFFFF&center=true&vCenter=true&width=640&height=40&lines=I+ship+production+systems;Anti-cheat+%2B+multiplayer+netcode;Own+the+VPS+as+well+as+the+app)](https://github.com/restneeded)
+
+<br/>
+
+<a href="https://rest.ac"><img src="https://img.shields.io/badge/rest.ac-websites%20%2B%20SEO-000000?style=for-the-badge&labelColor=000000" alt="rest.ac"/></a>
+<a href="https://x.com/N3WR3ST"><img src="https://img.shields.io/badge/X%20%40N3WR3ST-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<img src="https://komarev.com/ghpvc/?username=restneeded&label=profile%20views&color=000000&style=for-the-badge" alt="Profile views"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### // restneeded
+
+**Rest.** Production software, game security, multiplayer systems, and the ops that keep them alive.
+
+I run my own VPS fleet. A lot of client work stays private on purpose. Public repos are the slice you can actually click.
+
+Small business websites and SEO go through **[Rest Services](https://rest.ac)**. Every job is quoted up front.
+
+</div>
+
+---
+
+## ▌ what I build
+
+| lane | reality |
+| :---: | :--- |
+| **anti-cheat** | RestAC for FiveM: Windows client detection, API, command center, enforcement path |
+| **multiplayer** | Server-authoritative games, Socket.IO, deterministic sims, rejoin that does not lie |
+| **full stack** | Next.js / Node products and client sites behind Cloudflare + nginx |
+| **ops** | PM2, bot/geo shields, local SEO, privacy-minded analytics, deploy scripts that survive 2am |
+
+---
+
+## ▌ public heat
+
+### big swings
+
+| project | what it is |
+| :--- | :--- |
+| [**secure-email-gateway**](https://github.com/restneeded/secure-email-gateway) | Self-hosted email encryption. `[secure]` in the subject → body + attachments go to a portal. Password + email OTP. Admin panel included. |
+| [**rest-monopoly**](https://github.com/restneeded/rest-monopoly) | Multiplayer 3D board game. Land on property → real-time FPS **Rent Gulag**. Server owns the money. |
+| [**cyber-rest**](https://github.com/restneeded/cyber-rest) | Lightweight Cyberpunk 2077 multiplayer free-roam / PvP framework |
+| [**deskthing**](https://github.com/restneeded/deskthing) | Control surface for a jailbroken Spotify Car Thing |
+
+### sharp tools
+
+| repo | job |
+| :--- | :--- |
+| [nginx-snippets](https://github.com/restneeded/nginx-snippets) | Cloudflare real IP, WebSocket proxy, SPA + geo patterns |
+| [pm2-ecosystem-templates](https://github.com/restneeded/pm2-ecosystem-templates) | API / dashboard / cluster / single-process PM2 configs |
+| [privacy-pageviews](https://github.com/restneeded/privacy-pageviews) | Cookie-free pageviews, IP prefix only, pruneable |
+| [socketio-websocket-only](https://github.com/restneeded/socketio-websocket-only) | Force WebSocket. No long-poll comfort blanket. |
+| [mulberry32-dice](https://github.com/restneeded/mulberry32-dice) | Deterministic PRNG + 2d6 for multiplayer |
+| [discord-bot-scaffold](https://github.com/restneeded/discord-bot-scaffold) | discord.py slash commands, cogs, admin gates |
+| [local-seo-runbook](https://github.com/restneeded/local-seo-runbook) | Local service SEO checklist that starts at GBP |
+| [restneeded-dotfiles](https://github.com/restneeded/restneeded-dotfiles) | PowerShell + bash helpers |
+
+---
+
+## ▌ stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,lua,cs,react,nextjs,nodejs,threejs&theme=dark" alt="languages"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,redis,prisma,docker,nginx,linux,cloudflare,git&theme=dark" alt="infra"/>
+
+<br/>
+
+`TypeScript` · `Node` · `React` · `Next` · `C++` · `Lua` · `Python` · `Socket.IO` · `Three.js` · `PostgreSQL` · `Redis` · `nginx` · `PM2` · `Cloudflare` · `Linux VPS`
+
+</div>
+
+---
+
+## ▌ signal
+
+<div align="center">
+
+<img height="165" src="https://raw.githubusercontent.com/restneeded/restneeded/output/stats.svg" alt="GitHub stats"/>
+<img height="165" src="https://raw.githubusercontent.com/restneeded/restneeded/output/streak.svg" alt="GitHub streak"/>
+
+<br/>
+
+<img height="165" src="https://raw.githubusercontent.com/restneeded/restneeded/output/top-langs.svg" alt="top languages"/>
+
+</div>
+
+---
+
+## ▌ graph
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/restneeded/restneeded/output/activity.svg" alt="activity graph"/>
+
+</div>
+
+---
+
+## ▌ snake
+
+<div align="center">
+
+<img alt="snake" src="https://raw.githubusercontent.com/restneeded/restneeded/output/github-snake-dark.svg" />
+
+<sub>contribution snake · regenerates on schedule</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+### hit me up
+
+[rest.ac](https://rest.ac) · [X](https://x.com/N3WR3ST) · open an issue on any public repo
+
+<br/>
+
+**I own the app and the box it runs on.**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=60&color=000000&text=BUILD%20%C2%B7%20SHIP%20%C2%B7%20KEEP%20IT%20UP&fontColor=ffffff&fontSize=16&fontAlignY=50&section=footer" alt="footer"/>
+
+</div>
